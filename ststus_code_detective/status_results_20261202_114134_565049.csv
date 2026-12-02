@@ -1,0 +1,7 @@
+﻿Check,Method,Path,URL,Status,Reason,Category,Description,Explanation,Request body
+1,GET,/posts/1,https://jsonplaceholder.typicode.com/posts/1,200,OK,Success,Request succeeded — resource returned,"2xx codes mean the server received, understood, and accepted the request.",
+2,GET,/posts/99999,https://jsonplaceholder.typicode.com/posts/99999,404,Not Found,Client Error,Not found — nothing exists at this URI,"4xx codes mean the request itself has a problem, such as a wrong URI or method, bad data, or missing credentials. Change the request before trying again.",
+3,POST,/posts,https://jsonplaceholder.typicode.com/posts,201,Created,Success,Request succeeded — resource created,"2xx codes mean the server received, understood, and accepted the request.","{""title"": ""Detective notes"", ""body"": ""Case opened"", ""userId"": 1}"
+4,DELETE,/posts/1,https://jsonplaceholder.typicode.com/posts/1,200,OK,Success,Request succeeded — resource deleted,"2xx codes mean the server received, understood, and accepted the request.",
+5,GET,/invalidendpoint,https://jsonplaceholder.typicode.com/invalidendpoint,404,Not Found,Client Error,Not found — nothing exists at this URI,"4xx codes mean the request itself has a problem, such as a wrong URI or method, bad data, or missing credentials. Change the request before trying again.",
+6,GET,/users/1/todos,https://jsonplaceholder.typicode.com/users/1/todos,200,OK,Success,Request succeeded — resource returned,"2xx codes mean the server received, understood, and accepted the request.",
